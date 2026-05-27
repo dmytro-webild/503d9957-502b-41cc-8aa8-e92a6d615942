@@ -11,7 +11,7 @@ import FaqDouble from '@/components/sections/faq/FaqDouble';
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FooterSimple from '@/components/sections/footer/FooterSimple';
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import { 
+import {
   Sparkles,
   Wrench,
   FlaskConical,
@@ -24,7 +24,7 @@ import {
   CircuitBoard,
   Car,
   Droplets,
-  Broom,
+  Brush,
   CalendarClock,
   CheckCircle,
   Users
@@ -66,7 +66,7 @@ export default function Page() {
         <HeroCentered
           title="Profesyonel Epoksi Zemin Çözümleri"
           description="Estetik, dayanıklı ve hijyenik zeminler için uzman ekibimizle tanışın. Mekanlarınıza değer katın."
-          background={{ variant: "floatingGradient" }}
+          background={{ variant: "plain" }}
           avatars={[
             { src: "http://img.b2bpic.net/free-photo/smiling-african-american-girl-sitting-cafe_1262-3083.jpg", alt: "Müşteri 1" },
             { src: "http://img.b2bpic.net/free-photo/confident-successful-middle-aged-business-leader_1262-4872.jpg", alt: "Müşteri 2" },
@@ -142,7 +142,7 @@ export default function Page() {
               items: [
                 { icon: Car, text: "Araç Trafiği İçin" },
                 { icon: Droplets, text: "Leke Direnci" },
-                { icon: Broom, text: "Kolay Temizlik" }
+                { icon: Brush, text: "Kolay Temizlik" }
               ],
               reverse: true
             }
@@ -265,7 +265,6 @@ export default function Page() {
           ]}
           bottomLeftText="© 2024 Epoksi Zeminler. Tüm hakları saklıdır."
           bottomRightText="Gizlilik Politikası | Kullanım Koşulları"
-          useInvertedBackground={false}
         />
       </div>
     </ThemeProvider>
