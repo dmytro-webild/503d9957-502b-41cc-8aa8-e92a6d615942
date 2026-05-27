@@ -80,7 +80,6 @@ export default function Page() {
             { text: "Hizmetlerimiz", href: "#hizmetler" }
           ]}
           buttonAnimation="slide-up"
-          useInvertedBackground={false}
         />
       </div>
       <div id="hakkimizda" data-section="hakkimizda">
